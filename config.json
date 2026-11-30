@@ -15,7 +15,7 @@
       "title": "Furima",
       "icon": "flower",
       "tile": "#3b3170",
-      "description": "Mercari-style marketplace backend: three gRPC services that never sell an item twice and charge each buyer exactly once."
+      "description": "C2C marketplace backend: three gRPC services that never sell an item twice and charge each buyer exactly once."
     },
     {
       "repo": "arifidris1103.github.io",
