@@ -7,7 +7,7 @@
   <a href="https://www.arifidris.com"><b>Portfolio · arifidris.com</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/arif-idris03">LinkedIn</a>
 </p>
 
-<img src="assets/about.svg" width="100%" alt="About Arif: Self-taught developer, building backends in Go. EEE graduate from Kindai University, Osaka, where I also worked in a ramen shop. Looking for a software engineering role in Japan, ideally with LLMs.">
+<img src="assets/about.svg" width="100%" alt="About Arif: Self-taught developer, building backends in Go. EEE graduate from Kindai University, Osaka, where I also worked in a ramen shop. Looking for a software engineering role in Japan, ideally with AI.">
 
 <img src="assets/stats.svg" width="100%" alt="GitHub stats as meal tickets">
 
