@@ -7,14 +7,14 @@
   <a href="https://www.arifidris.com"><b>Portfolio · arifidris.com</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/arif-idris03">LinkedIn</a>
 </p>
 
-<img src="assets/about.svg" width="100%" alt="About Arif: Self-taught developer, building backends in Go. EEE graduate from Kindai University, Osaka, where I also worked in a ramen shop. Looking for a software engineering role in Japan, ideally with AI.">
+<img src="assets/about.svg" width="100%" alt="About Arif: Self-taught developer, building backends in Go. EEE graduate from Kindai University, Osaka, where I also worked in a ramen shop. Looking for a software engineering role in Japan, ideally with LLMs.">
 
 <img src="assets/stats.svg" width="100%" alt="GitHub stats as meal tickets">
 
 <img src="assets/header-projects.svg" width="100%" alt="Projects">
 
 <p align="center">
-  <a href="https://github.com/arifidris1103/furima"><img src="assets/project-furima.svg" width="49%" alt="Furima: Mercari-style marketplace backend: three gRPC services that never sell an item twice and charge each buyer exactly once."></a>
+  <a href="https://github.com/arifidris1103/furima"><img src="assets/project-furima.svg" width="49%" alt="Furima: C2C marketplace backend: three gRPC services that never sell an item twice and charge each buyer exactly once."></a>
   <a href="https://github.com/arifidris1103/arifidris1103.github.io"><img src="assets/project-arifidris1103.github.io.svg" width="49%" alt="Menya Arif: My 3D portfolio: a ramen stall under an Osaka train line, with an AI chef who answers questions about me."></a>
 </p>
 
