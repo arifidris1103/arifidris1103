@@ -410,7 +410,7 @@ export function renderProject(p, info, fonts) {
 export function renderActivity(data, fonts) {
   const W = 960, H = 250;
   let b = cardBg(W, H);
-  b += header(40, 54, 'ACTIVITY', '営業日 · days the stall was open');
+  b += header(40, 54, 'ACTIVITY', 'アクティビティ');
   const days = (data.contributions?.days || []).slice(-7 * 30);
   // align to weeks starting on Sunday
   const first = days.length ? new Date(days[0].date + 'T00:00:00Z').getUTCDay() : 0;

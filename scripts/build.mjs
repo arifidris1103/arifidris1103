@@ -105,7 +105,7 @@ const out = {};
 out['assets/stall.svg'] = R.renderStall(data, fonts);
 out['assets/about.svg'] = R.renderAbout(cfg, data, fonts);
 out['assets/stats.svg'] = R.renderStats(data, fonts);
-out['assets/header-projects.svg'] = R.renderHeader('PROJECTS', 'お品書き · the menu', fonts);
+out['assets/header-projects.svg'] = R.renderHeader('PROJECTS', 'プロジェクト', fonts);
 for (const p of cfg.projects) out[`assets/project-${p.repo}.svg`] = R.renderProject(p, data.repos?.[p.repo], fonts);
 out['assets/activity.svg'] = R.renderActivity(data, fonts);
 

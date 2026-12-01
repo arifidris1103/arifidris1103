@@ -6,7 +6,7 @@ from fontTools import subset
 from fontTools.ttLib import TTFont
 
 root = pathlib.Path(__file__).resolve().parent.parent
-src = (root / 'scripts' / 'render.mjs').read_text(encoding='utf-8') + (root / 'config.json').read_text(encoding='utf-8')
+src = ''.join((root / f).read_text(encoding='utf-8') for f in ('scripts/render.mjs', 'scripts/build.mjs', 'config.json'))
 jp = sorted({c for c in src if ord(c) > 0x2FFF})
 latin = [chr(c) for c in range(0x20, 0x7F)] + list('·…—–’‘“”×÷°¥')
 for path, chars, out in ((sys.argv[1], latin, 'dg-latin.woff2'), (sys.argv[2], jp, 'dg-jp.woff2')):
