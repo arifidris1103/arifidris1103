@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:14:36.656Z",
+ "generated_at": "2026-12-01T01:44:14.873Z",
  "user": {
   "followers": 0,
   "public_repos": 6,
@@ -34,43 +34,43 @@
  "commits": [
   {
    "repo": "autograd_engine",
+   "message": "Create LICENSE",
+   "date": "2026-12-01T01:03:01Z"
+  },
+  {
+   "repo": "autograd_engine",
+   "message": "Update README.md",
+   "date": "2026-12-01T00:50:06Z"
+  },
+  {
+   "repo": "autograd_engine",
+   "message": "Milestone 7: transformer, val 2.0753; README",
+   "date": "2026-12-01T00:47:31Z"
+  },
+  {
+   "repo": "autograd_engine",
+   "message": "Step 7d: Adam optimiser",
+   "date": "2026-12-01T00:36:34Z"
+  },
+  {
+   "repo": "autograd_engine",
+   "message": "Step 7c: attention heads, transformer block, no-peeking test",
+   "date": "2026-12-01T00:05:18Z"
+  },
+  {
+   "repo": "autograd_engine",
+   "message": "Step 7b: sequences and max length",
+   "date": "2026-11-30T23:59:26Z"
+  },
+  {
+   "repo": "autograd_engine",
+   "message": "Step 7a: Add, Scale, Transpose, ConcatCols, CausalSoftmax",
+   "date": "2026-11-30T23:52:27Z"
+  },
+  {
+   "repo": "autograd_engine",
    "message": "README: milestone 6 results",
    "date": "2026-11-30T12:15:17Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "Step 6e: name generation with temperature",
-   "date": "2026-11-30T12:03:01Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "Step 6d: neural char model, val 2.1492 vs bigram 2.4550",
-   "date": "2026-11-30T11:41:21Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "Step 6b: bigram baseline, val loss 2.4550",
-   "date": "2026-11-30T11:30:14Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "Step 6a: vocabulary and next-character examples",
-   "date": "2026-11-30T11:25:13Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "Add README; print misclassified digits",
-   "date": "2026-11-30T09:54:51Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "Milestone 5: MNIST 97.19% test accuracy",
-   "date": "2026-11-30T09:49:57Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "Step 5d: softmax, cross-entropy, argmax",
-   "date": "2026-11-30T09:38:16Z"
   },
   {
    "repo": "pokedex_cli",
@@ -85,10 +85,6 @@
  ],
  "contributions": {
   "days": [
-   {
-    "date": "2025-12-01",
-    "count": 0
-   },
    {
     "date": "2025-12-02",
     "count": 0
@@ -1544,21 +1540,25 @@
    {
     "date": "2026-11-30",
     "count": 25
+   },
+   {
+    "date": "2026-12-01",
+    "count": 8
    }
   ],
-  "total_year": 78,
-  "commits_year": 71
+  "total_year": 86,
+  "commits_year": 79
  },
  "repos": {
-  "autograd_engine": {
-   "stars": 0,
-   "language": "Go",
-   "url": "https://github.com/arifidris1103/autograd_engine"
-  },
   "arifidris1103": {
    "stars": 0,
    "language": "JavaScript",
    "url": "https://github.com/arifidris1103/arifidris1103"
+  },
+  "autograd_engine": {
+   "stars": 0,
+   "language": "Go",
+   "url": "https://github.com/arifidris1103/autograd_engine"
   },
   "pokedex_cli": {
    "stars": 0,
