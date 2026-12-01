@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T01:44:14.873Z",
+ "generated_at": "2026-12-01T16:06:27.029Z",
  "user": {
   "followers": 0,
   "public_repos": 6,
@@ -8,11 +8,11 @@
  "languages": [
   {
    "name": "JavaScript",
-   "pct": 48
+   "pct": 46
   },
   {
    "name": "Go",
-   "pct": 26
+   "pct": 27
   },
   {
    "name": "Python",
@@ -24,7 +24,7 @@
   },
   {
    "name": "CSS",
-   "pct": 5
+   "pct": 4
   },
   {
    "name": "Makefile",
@@ -32,6 +32,16 @@
   }
  ],
  "commits": [
+  {
+   "repo": "arifidris1103.github.io",
+   "message": "Use the pixel font for Q",
+   "date": "2026-12-01T01:55:31Z"
+  },
+  {
+   "repo": "arifidris1103.github.io",
+   "message": "Update skills section",
+   "date": "2026-12-01T01:53:35Z"
+  },
   {
    "repo": "autograd_engine",
    "message": "Create LICENSE",
@@ -71,16 +81,6 @@
    "repo": "autograd_engine",
    "message": "README: milestone 6 results",
    "date": "2026-11-30T12:15:17Z"
-  },
-  {
-   "repo": "pokedex_cli",
-   "message": "Update README.md",
-   "date": "2026-11-29T00:00:08Z"
-  },
-  {
-   "repo": "arifidris1103.github.io",
-   "message": "Update Furima logo",
-   "date": "2026-11-28T10:26:48Z"
   }
  ],
  "contributions": {
@@ -1543,13 +1543,18 @@
    },
    {
     "date": "2026-12-01",
-    "count": 8
+    "count": 10
    }
   ],
-  "total_year": 86,
-  "commits_year": 79
+  "total_year": 88,
+  "commits_year": 81
  },
  "repos": {
+  "arifidris1103.github.io": {
+   "stars": 0,
+   "language": "JavaScript",
+   "url": "https://github.com/arifidris1103/arifidris1103.github.io"
+  },
   "arifidris1103": {
    "stars": 0,
    "language": "JavaScript",
@@ -1564,11 +1569,6 @@
    "stars": 0,
    "language": "Go",
    "url": "https://github.com/arifidris1103/pokedex_cli"
-  },
-  "arifidris1103.github.io": {
-   "stars": 0,
-   "language": "JavaScript",
-   "url": "https://github.com/arifidris1103/arifidris1103.github.io"
   },
   "furima": {
    "stars": 0,
