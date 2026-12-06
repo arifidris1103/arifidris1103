@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:34:37.363Z",
+ "generated_at": "2026-12-06T20:32:14.610Z",
  "user": {
   "followers": 0,
   "public_repos": 6,
@@ -8,15 +8,15 @@
  "languages": [
   {
    "name": "JavaScript",
-   "pct": 46
+   "pct": 45
   },
   {
    "name": "Go",
-   "pct": 27
+   "pct": 29
   },
   {
    "name": "Python",
-   "pct": 17
+   "pct": 16
   },
   {
    "name": "HTML",
@@ -32,6 +32,31 @@
   }
  ],
  "commits": [
+  {
+   "repo": "furima",
+   "message": "Week 1: listing-svc gRPC server with JWT auth",
+   "date": "2026-12-06T09:19:53Z"
+  },
+  {
+   "repo": "arifidris1103.github.io",
+   "message": "Add Autograd Engine project card",
+   "date": "2026-12-06T08:44:20Z"
+  },
+  {
+   "repo": "furima",
+   "message": "Fix README typos",
+   "date": "2026-12-06T08:41:18Z"
+  },
+  {
+   "repo": "furima",
+   "message": "Week 1: listing service and the 100-buyer race test",
+   "date": "2026-12-06T08:38:56Z"
+  },
+  {
+   "repo": "furima",
+   "message": "Week 1: connect listing-svc to Postgres and run migrations",
+   "date": "2026-12-06T01:57:26Z"
+  },
   {
    "repo": "arifidris1103.github.io",
    "message": "Use the pixel font for Q",
@@ -56,31 +81,6 @@
    "repo": "autograd_engine",
    "message": "Milestone 7: transformer, val 2.0753; README",
    "date": "2026-12-01T00:47:31Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "Step 7d: Adam optimiser",
-   "date": "2026-12-01T00:36:34Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "Step 7c: attention heads, transformer block, no-peeking test",
-   "date": "2026-12-01T00:05:18Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "Step 7b: sequences and max length",
-   "date": "2026-11-30T23:59:26Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "Step 7a: Add, Scale, Transpose, ConcatCols, CausalSoftmax",
-   "date": "2026-11-30T23:52:27Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "README: milestone 6 results",
-   "date": "2026-11-30T12:15:17Z"
   }
  ],
  "contributions": {
@@ -1543,22 +1543,27 @@
    },
    {
     "date": "2026-12-06",
-    "count": 0
+    "count": 5
    }
   ],
-  "total_year": 88,
-  "commits_year": 81
+  "total_year": 93,
+  "commits_year": 86
  },
  "repos": {
-  "arifidris1103": {
+  "furima": {
    "stars": 0,
-   "language": "JavaScript",
-   "url": "https://github.com/arifidris1103/arifidris1103"
+   "language": "Go",
+   "url": "https://github.com/arifidris1103/furima"
   },
   "arifidris1103.github.io": {
    "stars": 0,
    "language": "JavaScript",
    "url": "https://github.com/arifidris1103/arifidris1103.github.io"
+  },
+  "arifidris1103": {
+   "stars": 0,
+   "language": "JavaScript",
+   "url": "https://github.com/arifidris1103/arifidris1103"
   },
   "autograd_engine": {
    "stars": 0,
@@ -1569,11 +1574,6 @@
    "stars": 0,
    "language": "Go",
    "url": "https://github.com/arifidris1103/pokedex_cli"
-  },
-  "furima": {
-   "stars": 0,
-   "language": "Go",
-   "url": "https://github.com/arifidris1103/furima"
   },
   "voxway": {
    "stars": 0,
