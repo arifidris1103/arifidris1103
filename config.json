@@ -18,11 +18,11 @@
       "description": "C2C marketplace backend: three gRPC services that never sell an item twice and charge each buyer exactly once."
     },
     {
-      "repo": "arifidris1103.github.io",
-      "title": "Menya Arif",
-      "icon": "bowl",
-      "tile": "#6e2a22",
-      "description": "My 3D portfolio: a ramen stall under an Osaka train line, with an AI chef who answers questions about me."
+      "repo": "autograd_engine",
+      "title": "autograd_engine",
+      "icon": "network",
+      "tile": "#2a2150",
+      "description": "A neural network engine from scratch in Go: autograd, tensors, a 97.19% MNIST classifier and a small transformer."
     },
     {
       "repo": "pokedex_cli",
@@ -38,5 +38,8 @@
       "tile": "#5c4a17",
       "description": "Voxel self-driving car simulator: pedestrians hop across the road and the car has to predict them."
     }
-  ]
+  ],
+  "boardNames": {
+    "arifidris1103.github.io": "Menya Arif"
+  }
 }

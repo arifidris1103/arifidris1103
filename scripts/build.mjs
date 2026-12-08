@@ -98,7 +98,7 @@ if (sample) console.log('Drawing with sample data from scripts/seed.json');
 const snapshot = JSON.stringify(data, null, 1);
 
 // show project titles instead of long repo names on the menu board
-const titles = Object.fromEntries(cfg.projects.map((p) => [p.repo, p.title]));
+const titles = { ...(cfg.boardNames || {}), ...Object.fromEntries(cfg.projects.map((p) => [p.repo, p.title])) };
 data.commits = (data.commits || []).map((c) => ({ ...c, repo: titles[c.repo] || c.repo }));
 
 const out = {};
