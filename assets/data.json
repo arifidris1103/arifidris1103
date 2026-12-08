@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:00:19.038Z",
+ "generated_at": "2026-12-08T06:00:40.755Z",
  "user": {
   "followers": 0,
   "public_repos": 6,
@@ -8,23 +8,23 @@
  "languages": [
   {
    "name": "JavaScript",
-   "pct": 45
+   "pct": 43
   },
   {
    "name": "Go",
-   "pct": 30
+   "pct": 37
   },
   {
    "name": "Python",
-   "pct": 16
-  },
-  {
-   "name": "HTML",
-   "pct": 5
+   "pct": 17
   },
   {
    "name": "CSS",
-   "pct": 4
+   "pct": 1
+  },
+  {
+   "name": "HTML",
+   "pct": 1
   },
   {
    "name": "Makefile",
@@ -32,6 +32,21 @@
   }
  ],
  "commits": [
+  {
+   "repo": "fraud_detection",
+   "message": "README; benchmark with the real model",
+   "date": "2026-12-08T02:29:33Z"
+  },
+  {
+   "repo": "fraud_detection",
+   "message": "Step 5b: runnable server with timeouts and graceful shutdown; sample requests",
+   "date": "2026-12-08T02:16:18Z"
+  },
+  {
+   "repo": "fraud_detection",
+   "message": "Steps 4-5a: save/load model, HTTP scoring server; fix dropped last batch",
+   "date": "2026-12-08T02:12:08Z"
+  },
   {
    "repo": "autograd_engine",
    "message": "Round-trip test: use non-zero biases so a zero-bias bug can't hide",
@@ -43,44 +58,29 @@
    "date": "2026-12-08T00:27:11Z"
   },
   {
+   "repo": "fraud_detection",
+   "message": "Step 3: fair comparison, threshold rule, test: 54/75 caught, 1 false alarm",
+   "date": "2026-12-08T00:22:49Z"
+  },
+  {
    "repo": "autograd_engine",
    "message": "Add WeightedSoftmaxCrossEntropy for imbalanced classes",
    "date": "2026-12-07T23:57:57Z"
   },
   {
+   "repo": "fraud_detection",
+   "message": "Step 2: logistic regression baseline, AP ~0.77",
+   "date": "2026-12-07T23:50:34Z"
+  },
+  {
+   "repo": "fraud_detection",
+   "message": "Step 1: load and explore the credit card data",
+   "date": "2026-12-07T14:10:15Z"
+  },
+  {
    "repo": "furima",
    "message": "Week 1: listing-svc gRPC server with JWT auth",
    "date": "2026-12-06T09:19:53Z"
-  },
-  {
-   "repo": "arifidris1103.github.io",
-   "message": "Add Autograd Engine project card",
-   "date": "2026-12-06T08:44:20Z"
-  },
-  {
-   "repo": "furima",
-   "message": "Fix README typos",
-   "date": "2026-12-06T08:41:18Z"
-  },
-  {
-   "repo": "furima",
-   "message": "Week 1: listing service and the 100-buyer race test",
-   "date": "2026-12-06T08:38:56Z"
-  },
-  {
-   "repo": "furima",
-   "message": "Week 1: connect listing-svc to Postgres and run migrations",
-   "date": "2026-12-06T01:57:26Z"
-  },
-  {
-   "repo": "arifidris1103.github.io",
-   "message": "Use the pixel font for Q",
-   "date": "2026-12-01T01:55:31Z"
-  },
-  {
-   "repo": "arifidris1103.github.io",
-   "message": "Update skills section",
-   "date": "2026-12-01T01:53:35Z"
   }
  ],
  "contributions": {
@@ -1383,7 +1383,7 @@
    },
    {
     "date": "2026-10-29",
-    "count": 3
+    "count": 0
    },
    {
     "date": "2026-10-30",
@@ -1407,15 +1407,15 @@
    },
    {
     "date": "2026-11-04",
-    "count": 4
+    "count": 0
    },
    {
     "date": "2026-11-05",
-    "count": 1
+    "count": 0
    },
    {
     "date": "2026-11-06",
-    "count": 3
+    "count": 2
    },
    {
     "date": "2026-11-07",
@@ -1435,19 +1435,19 @@
    },
    {
     "date": "2026-11-11",
-    "count": 3
+    "count": 0
    },
    {
     "date": "2026-11-12",
-    "count": 5
+    "count": 3
    },
    {
     "date": "2026-11-13",
-    "count": 2
+    "count": 0
    },
    {
     "date": "2026-11-14",
-    "count": 2
+    "count": 1
    },
    {
     "date": "2026-11-15",
@@ -1459,15 +1459,15 @@
    },
    {
     "date": "2026-11-17",
-    "count": 8
+    "count": 4
    },
    {
     "date": "2026-11-18",
-    "count": 6
+    "count": 4
    },
    {
     "date": "2026-11-19",
-    "count": 3
+    "count": 0
    },
    {
     "date": "2026-11-20",
@@ -1499,11 +1499,11 @@
    },
    {
     "date": "2026-11-27",
-    "count": 5
+    "count": 4
    },
    {
     "date": "2026-11-28",
-    "count": 2
+    "count": 0
    },
    {
     "date": "2026-11-29",
@@ -1515,7 +1515,7 @@
    },
    {
     "date": "2026-12-01",
-    "count": 10
+    "count": 8
    },
    {
     "date": "2026-12-02",
@@ -1535,40 +1535,40 @@
    },
    {
     "date": "2026-12-06",
-    "count": 5
+    "count": 4
    },
    {
     "date": "2026-12-07",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2026-12-08",
-    "count": 3
+    "count": 10
    }
   ],
-  "total_year": 96,
-  "commits_year": 89
+  "total_year": 72,
+  "commits_year": 65
  },
  "repos": {
-  "autograd_engine": {
-   "stars": 0,
-   "language": "Go",
-   "url": "https://github.com/arifidris1103/autograd_engine"
-  },
   "arifidris1103": {
    "stars": 0,
    "language": "JavaScript",
    "url": "https://github.com/arifidris1103/arifidris1103"
   },
+  "fraud_detection": {
+   "stars": 0,
+   "language": "Go",
+   "url": "https://github.com/arifidris1103/fraud_detection"
+  },
+  "autograd_engine": {
+   "stars": 0,
+   "language": "Go",
+   "url": "https://github.com/arifidris1103/autograd_engine"
+  },
   "furima": {
    "stars": 0,
    "language": "Go",
    "url": "https://github.com/arifidris1103/furima"
-  },
-  "arifidris1103.github.io": {
-   "stars": 0,
-   "language": "JavaScript",
-   "url": "https://github.com/arifidris1103/arifidris1103.github.io"
   },
   "pokedex_cli": {
    "stars": 0,

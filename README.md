@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/arifidris1103/furima"><img src="assets/project-furima.svg" width="49%" alt="Furima: C2C marketplace backend: three gRPC services that never sell an item twice and charge each buyer exactly once."></a>
-  <a href="https://github.com/arifidris1103/arifidris1103.github.io"><img src="assets/project-arifidris1103.github.io.svg" width="49%" alt="Menya Arif: My 3D portfolio: a ramen stall under an Osaka train line, with an AI chef who answers questions about me."></a>
+  <a href="https://github.com/arifidris1103/autograd_engine"><img src="assets/project-autograd_engine.svg" width="49%" alt="autograd_engine: A neural network engine from scratch in Go: autograd, tensors, a 97.19% MNIST classifier and a small transformer."></a>
 </p>
 
 <p align="center">
