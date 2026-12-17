@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:06:15.615Z",
+ "generated_at": "2026-12-17T22:06:09.763Z",
  "user": {
   "followers": 0,
   "public_repos": 8,
@@ -7,31 +7,71 @@
  },
  "languages": [
   {
-   "name": "JavaScript",
-   "pct": 43
+   "name": "Go",
+   "pct": 42
   },
   {
-   "name": "Go",
-   "pct": 33
+   "name": "JavaScript",
+   "pct": 36
   },
   {
    "name": "Python",
-   "pct": 15
+   "pct": 13
   },
   {
    "name": "HTML",
-   "pct": 5
-  },
-  {
-   "name": "CSS",
    "pct": 4
   },
   {
-   "name": "Makefile",
+   "name": "CSS",
+   "pct": 3
+  },
+  {
+   "name": "PLpgSQL",
    "pct": 1
   }
  ],
  "commits": [
+  {
+   "repo": "Wallet_Double_Entry_Ledger",
+   "message": "auth services with argon2id passwords, EdDSA access tokens and rotating refresh tokens",
+   "date": "2026-12-17T14:47:34Z"
+  },
+  {
+   "repo": "Wallet_Double_Entry_Ledger",
+   "message": "idempotency keys for deposit and transfer, with a Redis",
+   "date": "2026-12-16T13:17:29Z"
+  },
+  {
+   "repo": "Wallet_Double_Entry_Ledger",
+   "message": "concurrency-safe transfer with row locks, lock ordering and retries",
+   "date": "2026-12-15T14:36:53Z"
+  },
+  {
+   "repo": "Wallet_Double_Entry_Ledger",
+   "message": "wallet API with deposits, validation and keyset pagination",
+   "date": "2026-12-14T14:13:57Z"
+  },
+  {
+   "repo": "Wallet_Double_Entry_Ledger",
+   "message": "config, slog logging, request IDs, middleware and HTTP erros",
+   "date": "2026-12-14T02:59:08Z"
+  },
+  {
+   "repo": "Wallet_Double_Entry_Ledger",
+   "message": "sqlc queries, pgx pool and ledger store",
+   "date": "2026-12-12T00:58:28Z"
+  },
+  {
+   "repo": "Wallet_Double_Entry_Ledger",
+   "message": "double-entry ledger schema and migrations",
+   "date": "2026-12-10T13:47:57Z"
+  },
+  {
+   "repo": "Wallet_Double_Entry_Ledger",
+   "message": "Project setup and wallet service skeleton",
+   "date": "2026-12-10T06:18:32Z"
+  },
   {
    "repo": "fraud_detection",
    "message": "README; benchmark with the real model",
@@ -41,46 +81,6 @@
    "repo": "fraud_detection",
    "message": "Step 5b: runnable server with timeouts and graceful shutdown; sample requests",
    "date": "2026-12-08T02:16:18Z"
-  },
-  {
-   "repo": "fraud_detection",
-   "message": "Steps 4-5a: save/load model, HTTP scoring server; fix dropped last batch",
-   "date": "2026-12-08T02:12:08Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "Round-trip test: use non-zero biases so a zero-bias bug can't hide",
-   "date": "2026-12-08T01:35:06Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "Add Network.Save and LoadNetwork (JSON)",
-   "date": "2026-12-08T00:27:11Z"
-  },
-  {
-   "repo": "fraud_detection",
-   "message": "Step 3: fair comparison, threshold rule, test: 54/75 caught, 1 false alarm",
-   "date": "2026-12-08T00:22:49Z"
-  },
-  {
-   "repo": "autograd_engine",
-   "message": "Add WeightedSoftmaxCrossEntropy for imbalanced classes",
-   "date": "2026-12-07T23:57:57Z"
-  },
-  {
-   "repo": "fraud_detection",
-   "message": "Step 2: logistic regression baseline, AP ~0.77",
-   "date": "2026-12-07T23:50:34Z"
-  },
-  {
-   "repo": "fraud_detection",
-   "message": "Step 1: load and explore the credit card data",
-   "date": "2026-12-07T14:10:15Z"
-  },
-  {
-   "repo": "furima",
-   "message": "Week 1: listing-svc gRPC server with JWT auth",
-   "date": "2026-12-06T09:19:53Z"
   }
  ],
  "contributions": {
@@ -1515,7 +1515,7 @@
    },
    {
     "date": "2026-12-10",
-    "count": 0
+    "count": 2
    },
    {
     "date": "2026-12-11",
@@ -1523,7 +1523,7 @@
    },
    {
     "date": "2026-12-12",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2026-12-13",
@@ -1531,29 +1531,29 @@
    },
    {
     "date": "2026-12-14",
-    "count": 0
+    "count": 2
    },
    {
     "date": "2026-12-15",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2026-12-16",
-    "count": 0
+    "count": 1
    },
    {
     "date": "2026-12-17",
-    "count": 1
+    "count": 2
    }
   ],
-  "total_year": 105,
-  "commits_year": 96
+  "total_year": 113,
+  "commits_year": 104
  },
  "repos": {
-  "Double-Entry-Wallet-Service": {
+  "Wallet_Double_Entry_Ledger": {
    "stars": 0,
-   "language": null,
-   "url": "https://github.com/arifidris1103/Double-Entry-Wallet-Service"
+   "language": "Go",
+   "url": "https://github.com/arifidris1103/Wallet_Double_Entry_Ledger"
   },
   "arifidris1103": {
    "stars": 0,
