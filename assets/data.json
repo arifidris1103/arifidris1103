@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T06:01:47.567Z",
+ "generated_at": "2026-12-23T13:49:31.194Z",
  "user": {
   "followers": 0,
-  "public_repos": 8,
+  "public_repos": 9,
   "stars": 0
  },
  "languages": [
@@ -32,6 +32,21 @@
   }
  ],
  "commits": [
+  {
+   "repo": "neetcode-submissions",
+   "message": "Add: is-anagram - submission-0",
+   "date": "2026-12-23T07:45:06Z"
+  },
+  {
+   "repo": "neetcode-submissions",
+   "message": "Bulk sync: 1 submission",
+   "date": "2026-12-23T07:23:14Z"
+  },
+  {
+   "repo": "neetcode-submissions",
+   "message": "Initialize NeetCode solutions repository",
+   "date": "2026-12-23T07:23:07Z"
+  },
   {
    "repo": "Wallet_Double_Entry_Ledger",
    "message": "auth services with argon2id passwords, EdDSA access tokens and rotating refresh tokens",
@@ -66,21 +81,6 @@
    "repo": "Wallet_Double_Entry_Ledger",
    "message": "double-entry ledger schema and migrations",
    "date": "2026-12-10T13:47:57Z"
-  },
-  {
-   "repo": "Wallet_Double_Entry_Ledger",
-   "message": "Project setup and wallet service skeleton",
-   "date": "2026-12-10T06:18:32Z"
-  },
-  {
-   "repo": "fraud_detection",
-   "message": "README; benchmark with the real model",
-   "date": "2026-12-08T02:29:33Z"
-  },
-  {
-   "repo": "fraud_detection",
-   "message": "Step 5b: runnable server with timeouts and graceful shutdown; sample requests",
-   "date": "2026-12-08T02:16:18Z"
   }
  ],
  "contributions": {
@@ -1543,13 +1543,18 @@
    },
    {
     "date": "2026-12-23",
-    "count": 0
+    "count": 4
    }
   ],
-  "total_year": 113,
-  "commits_year": 104
+  "total_year": 117,
+  "commits_year": 107
  },
  "repos": {
+  "neetcode-submissions": {
+   "stars": 0,
+   "language": "Go",
+   "url": "https://github.com/arifidris1103/neetcode-submissions"
+  },
   "arifidris1103": {
    "stars": 0,
    "language": "JavaScript",
