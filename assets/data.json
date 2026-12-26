@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:56:07.107Z",
+ "generated_at": "2026-12-26T05:54:06.928Z",
  "user": {
   "followers": 0,
   "public_repos": 9,
@@ -33,6 +33,16 @@
  ],
  "commits": [
   {
+   "repo": "payments",
+   "message": "Create README.md",
+   "date": "2026-12-26T01:17:50Z"
+  },
+  {
+   "repo": "neetcode-submissions",
+   "message": "Add: three-integer-sum - submission-0",
+   "date": "2026-12-26T00:30:58Z"
+  },
+  {
    "repo": "neetcode-submissions",
    "message": "Add: two-integer-sum-ii - submission-0",
    "date": "2026-12-25T14:22:27Z"
@@ -53,42 +63,28 @@
    "date": "2026-12-23T07:23:07Z"
   },
   {
-   "repo": "Wallet_Double_Entry_Ledger",
+   "repo": "payments",
    "message": "auth services with argon2id passwords, EdDSA access tokens and rotating refresh tokens",
    "date": "2026-12-17T14:47:34Z"
   },
   {
-   "repo": "Wallet_Double_Entry_Ledger",
+   "repo": "payments",
    "message": "idempotency keys for deposit and transfer, with a Redis",
    "date": "2026-12-16T13:17:29Z"
   },
   {
-   "repo": "Wallet_Double_Entry_Ledger",
+   "repo": "payments",
    "message": "concurrency-safe transfer with row locks, lock ordering and retries",
    "date": "2026-12-15T14:36:53Z"
   },
   {
-   "repo": "Wallet_Double_Entry_Ledger",
+   "repo": "payments",
    "message": "wallet API with deposits, validation and keyset pagination",
    "date": "2026-12-14T14:13:57Z"
-  },
-  {
-   "repo": "Wallet_Double_Entry_Ledger",
-   "message": "config, slog logging, request IDs, middleware and HTTP erros",
-   "date": "2026-12-14T02:59:08Z"
-  },
-  {
-   "repo": "Wallet_Double_Entry_Ledger",
-   "message": "sqlc queries, pgx pool and ledger store",
-   "date": "2026-12-12T00:58:28Z"
   }
  ],
  "contributions": {
   "days": [
-   {
-    "date": "2025-12-26",
-    "count": 0
-   },
    {
     "date": "2025-12-27",
     "count": 0
@@ -1544,12 +1540,21 @@
    {
     "date": "2026-12-25",
     "count": 1
+   },
+   {
+    "date": "2026-12-26",
+    "count": 2
    }
   ],
-  "total_year": 118,
-  "commits_year": 108
+  "total_year": 120,
+  "commits_year": 110
  },
  "repos": {
+  "payments": {
+   "stars": 0,
+   "language": "Go",
+   "url": "https://github.com/arifidris1103/payments"
+  },
   "neetcode-submissions": {
    "stars": 0,
    "language": "Go",
@@ -1559,11 +1564,6 @@
    "stars": 0,
    "language": "JavaScript",
    "url": "https://github.com/arifidris1103/arifidris1103"
-  },
-  "Wallet_Double_Entry_Ledger": {
-   "stars": 0,
-   "language": "Go",
-   "url": "https://github.com/arifidris1103/Wallet_Double_Entry_Ledger"
   },
   "fraud_detection": {
    "stars": 0,
